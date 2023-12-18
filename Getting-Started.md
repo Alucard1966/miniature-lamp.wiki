@@ -1,2 +1,4 @@
-[![](https://www.google.com/url?sa=i&url=https%3A%2F%2Fen.m.wikipedia.org%2Fwiki%2FFile%3APluralsight_Logo.svg&psig=AOvVaw3ORpJYoU5PGBzA0GraP3VQ&ust=1703013975828000&source=images&cd=vfe&ved=0CBIQjRxqFwoTCKjpytDbmYMDFQAAAAAdAAAAABAE)](https://e7.pngegg.com/pngimages/560/589/png-clipart-farmington-amazon-com-pluralsight-technology-learning-technology-electronics-text-thumbnail.png)
+<img src='https://e7.pngegg.com/pngimages/560/589/png-clipart-farmington-amazon-com-pluralsight-technology-learning-technology-electronics-text-thumbnail.png' />
+
+
 This page contains all the getting started info.
